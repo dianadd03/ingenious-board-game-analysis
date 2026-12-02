@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.idea/
+*.zip
+
+# Local course datasets and evaluation materials
+/src/testare/
+/src/evaluare/
+/src/set_date/
+
+# Generated results
+/src/rez_DorneanuDD/
+/src/rezultate/
+/src/rezultate_fake_test/
+/src/rezultate_antrenare/
